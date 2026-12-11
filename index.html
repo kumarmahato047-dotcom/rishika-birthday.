@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise for Rishika</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;
+    font-family:Georgia,serif;color:#684b55;
+    background:radial-gradient(circle at top,#fff8fa,#f8e8ee 65%,#f3dfe7)}
+  .card{width:min(100%,520px);text-align:center;padding:42px 28px;
+    border:1px solid #efd3dd;border-radius:26px;background:#fffafbdc;
+    box-shadow:0 18px 55px #9d65751c}
+  .flower{font-size:34px}
+  h1{font-size:clamp(30px,8vw,44px);font-weight:normal;margin:18px 0 8px;color:#a65f78}
+  .sub{font-family:Arial,sans-serif;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#a47b88}
+  button{margin-top:28px;border:0;border-radius:30px;padding:14px 25px;
+    background:#b96f88;color:white;font-size:15px;cursor:pointer}
+  button:hover{background:#a65f78}
+  .letter{display:none;margin-top:28px;padding-top:24px;border-top:1px solid #efd3dd;
+    font-size:18px;line-height:1.8}
+  .sign{font-family:Arial,sans-serif;font-size:13px;letter-spacing:1px;color:#a47b88;margin-top:22px}
+  .tiny{font-family:Arial,sans-serif;font-size:12px;color:#b18d99;margin-top:25px}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="flower">🌷 ✨ 🌷</div>
+  <div class="sub">A little birthday surprise</div>
+  <h1>Happy Birthday, Rishika!</h1>
+  <p>Today is all about you. Here's a little wish from a friend.</p>
+  <button id="open">Open your surprise 🎁</button>
+  <section class="letter" id="letter">
+    Time changes a lot of things, but some memories always remain special.
+    Wishing you lots of happiness, success and beautiful moments ahead.
+    Keep smiling and keep shining. Happy Birthday! ✨🎂
+    <div class="sign">— FROM A FRIEND</div>
+  </section>
+  <div class="tiny">Wishing you a lovely year ahead ♡</div>
+</main>
+<script>
+document.getElementById('open').addEventListener('click',function(){
+  document.getElementById('letter').style.display='block';
+  this.style.display='none';
+});
+</script>
+</body>
+</html>
